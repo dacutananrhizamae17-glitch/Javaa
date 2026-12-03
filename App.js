@@ -1,6 +1,6 @@
 // App.js
 // Activity 7: Persistent Notes App (AsyncStorage + CRUD), all in one file
-// Melben Belano - BSSIT 3A, Northwest Samar State University
+// Dacutanan, rhiza mae - BSIT 3A, Northwest Samar State University
 
 import React, { useEffect, useState } from 'react';
 import {
